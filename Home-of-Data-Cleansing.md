@@ -11,14 +11,23 @@ En el nostre cas la pràctica seà....
 Aquesta pràctica ha esta realitzada de forma individual per Ivan Puig (ipuiglob@uoc.edu).
 
 ## Index de la pràctica:
-* Context.
+* Objectius.
 * Contingut.
 * Llicencia.
 * Còdig.
 * Datasets.
 
 
+## Objectius:
+Els objectius concrets d’aquesta pràctica són:
 
+* Aprendre a aplicar els coneixements adquirits i la seva capacitat de resolució de problemes en entorns nous o poc coneguts dintre de contextos més amplis o multidisciplinaris.
+* Saber identificar les dades rellevants i els tractaments necessaris (integració, neteja i validació) per dur a terme un projecte analític.
+* Aprendre a analitzar les dades adequadament per abordar la informació continguda en les dades.
+Identificar la millor representació dels resultats per tal d’aportar conclusions sobre el problema plantejat en el procés analític.
+* Actuar amb els principis ètics i legals relacionats amb la manipulació de dades en funció de l'àmbit d'aplicació.
+* Desenvolupar les habilitats d'aprenentatge que els permetin continuar estudiant d'una manera que haurà de ser en gran manera autodirigida o autònoma.
+* Desenvolupar la capacitat de cerca, gestió i ús d'informació i recursos en l'àmbit de la ciència de dades.
 
 ## Llicencia:
 
