@@ -40,6 +40,8 @@ Permissions of this strong copyleft license are conditioned on making available 
 
 ## Còdig:
 
+El còdig desenvolupat per a la pràctica pot ser localitzat i descarregat del repositori "Data_Cleansing". El nom del fitxer es "**Script_R.R**" i està en format R.
 
 ## Dataset:
 
+El Dataset utilitzat per a la pràctica es pot descarregar del propi repositori "Data_Cleansing" o també de la web de Kaggle, concretament des de el link següent: [Kaggle: Titanic](https://www.kaggle.com/c/titanic)
