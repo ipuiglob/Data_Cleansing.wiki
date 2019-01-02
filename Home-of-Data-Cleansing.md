@@ -44,4 +44,4 @@ El còdig desenvolupat per a la pràctica pot ser localitzat i descarregat del r
 
 ## Dataset:
 
-El Dataset utilitzat per a la pràctica es pot descarregar del propi repositori "Data_Cleansing" o també de la web de Kaggle, concretament des de el link següent: [Kaggle: Titanic](https://www.kaggle.com/c/titanic)
+El Dataset utilitzat per a la pràctica es pot descarregar del propi repositori "Data_Cleansing" o també de la web de Kaggle, concretament des de el link següent: [Kaggle: Titanic Machine Learning from Disaster](https://www.kaggle.com/c/titanic)
