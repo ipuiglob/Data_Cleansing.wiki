@@ -32,6 +32,7 @@ Identificar la millor representació dels resultats per tal d’aportar conclusi
 
 ## Contingut:
 
+Tot el desenvolupament de la pràctica, juntament amb l'anàlisi de les dades i les conclusions extretes d'aquest anàlisis han estat descrites en el document "ipuiglob-PRAC2.docx" que pot ser visualitzat o descarregat des de el repositori "Data_Cleansing".
 
 ## Llicencia:
 
